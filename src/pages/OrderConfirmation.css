@@ -1,0 +1,105 @@
+.confirmation-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 24px;
+}
+
+.confirmation-box {
+  max-width: 560px;
+  width: 100%;
+  text-align: center;
+  padding: 64px 48px;
+  background-color: var(--card);
+  border: 1px solid rgba(200, 169, 110, 0.15);
+  border-radius: 4px;
+}
+
+.confirmation-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 1px solid rgba(200, 169, 110, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 32px;
+  color: var(--gold);
+}
+
+.section-label {
+  font-family: 'Space Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+
+.confirmation-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 36px;
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.confirmation-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  color: var(--grey);
+  line-height: 1.8;
+  margin-bottom: 40px;
+}
+
+.confirmation-divider {
+  height: 1px;
+  background: rgba(200, 169, 110, 0.1);
+  margin-bottom: 32px;
+}
+
+.confirmation-details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.detail-label {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: var(--grey);
+}
+
+.detail-value {
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  color: var(--cream);
+}
+
+.confirmation-btn {
+  display: inline-block;
+  padding: 14px 40px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  border-radius: 2px;
+  transition: all 0.2s;
+}
+
+.confirmation-btn:hover {
+  background-color: var(--gold);
+  color: var(--black);
+}
